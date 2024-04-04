@@ -10,3 +10,5 @@ Measuring and writing to Google Spreadsheet
 
 - [ ] Update GH with new module and code
 - [ ] Credit to: [https://github.com/PerfecXX/MicroPython-GoogleSheet/tree/main](https://github.com/PerfecXX/MicroPython-GoogleSheet/tree/main)
+
+- [ ] Messaging for Too Hot!
